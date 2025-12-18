@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-LOBE070715MJCZLVA7
+LOBE070715MJCZLVA7
